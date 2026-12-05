@@ -3,48 +3,128 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Support – HallelujahMeet</title>
-  <meta name="description" content="Support information for the HallelujahMeet iOS and Android apps.">
+  <title>Help &amp; frequently asked questions – HallelujahMeet</title>
+  <meta name="description" content="Quick answers and support for the HallelujahMeet iOS and Android apps.">
   <link rel="stylesheet" href="style.css">
+  <script src="support.js" defer></script>
 </head>
 <body>
-  <main class="document">
+  <main class="document help-center">
     <a class="back" href="index.html">← HallelujahMeet</a>
-    <h1>Support</h1>
-    <p>Help for the HallelujahMeet iOS and Android apps.</p>
 
-    <section lang="nb">
-<h2>Gratisversjon, Premium og abonnement</h2>
-<p>HallelujahMeet er gratis med reklame. Du kan dele anonyme bønneforespørsler, be for andre, utforske bønner på jordkloden, finne kirker, lese Bibelen, søke med tekst og lese dagens bibelvers og andakt.</p>
-<p>På Android kan du hoppe over introduksjonen. Premium er frivillig og gir reklamefri bruk, stemmesøk i Feel the Bible og dypere bibelforklaringer. 50 prosent av netto abonnementsinntekter avsettes til bibelarbeid.</p>
-<p>Kvalifiserte nye abonnenter på Google Play kan prøve Premium gratis i 14 dager. Deretter starter et betalt månedsabonnement automatisk dersom du ikke sier opp før fornyelsen. Gjeldende pris og vilkår vises før kjøpet.</p>
-<p>På Android kan abonnementet administreres fra profilen. Du kan også åpne <a href="https://play.google.com/store/account/subscriptions">Google Play-abonnementer</a> eller <a href="https://apps.apple.com/account/subscriptions">Apple-abonnementer</a> for å administrere eller avslutte abonnementet. På iPhone: Innstillinger → navnet ditt → Abonnementer. På Android: Google Play → profilbildet → Betalinger og abonnementer → Abonnementer.</p>
-<p>Etter at tilgangen utløper, kan du fortsette gratis. Sletting av appen eller kontoen avslutter ikke abonnementet. Bruk samme butikkonto ved gjenoppretting av kjøp, og kontakt support hvis Premium ikke aktiveres.</p>
-</section>
-<section lang="en">
-<h2>Free access, Premium and subscriptions</h2>
-<p>HallelujahMeet is free with advertising. Share anonymous prayer requests, pray for others, explore prayers on the globe, discover churches, read Scripture, search using text and read the daily Bible verse and devotional.</p>
-<p>On Android, you can skip the introduction. Premium is optional and includes an ad-free experience, voice search in Feel the Bible and deeper Bible explanations. Fifty percent of net subscription proceeds are allocated to Bible work.</p>
-<p>Eligible new Google Play subscribers can try Premium free for 14 days. A paid monthly subscription starts automatically unless canceled before renewal. The applicable price and terms are shown before purchase.</p>
-<p>On Android, manage your subscription from your profile. You can also manage or cancel through <a href="https://play.google.com/store/account/subscriptions">Google Play subscriptions</a> or <a href="https://apps.apple.com/account/subscriptions">Apple subscriptions</a>. On iPhone: Settings → your name → Subscriptions. On Android: Google Play → profile picture → Payments &amp; subscriptions → Subscriptions.</p>
-<p>After access expires, you can continue using the free version. Uninstalling the app or deleting your account does not cancel your subscription. Use the same store account to restore purchases and contact support if Premium is not activated.</p>
-</section>
-<!-- TODO VERIFY: Exact in-app subscription and restore menu labels; iOS trial and Premium feature availability. -->
+    <div class="help-heading">
+      <div>
+        <p class="eyebrow">HallelujahMeet</p>
+        <h1 id="help-title">Help &amp; FAQ</h1>
+      </div>
+      <div class="language-switch" role="group" aria-label="Language / Språk">
+        <button type="button" data-language-button="en" aria-pressed="true">English</button>
+        <button type="button" data-language-button="nb" aria-pressed="false">Norsk</button>
+      </div>
+    </div>
 
-    <h2>Language and automatic translation</h2>
-    <p>Open Profile → Language to choose the language for Bible verses, devotionals and shared prayers. Automatically translated prayers can be switched back to the original text from the prayer card.</p>
+    <label class="search-box">
+      <span class="sr-only">Search for help</span>
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m21 21-4.35-4.35m2.35-5.15a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0Z"/></svg>
+      <input id="help-search" type="search" placeholder="Search for help" autocomplete="off">
+    </label>
+    <p id="search-status" class="search-status" role="status" aria-live="polite"></p>
 
-    <h2>Delete your account and data</h2>
-    <p>On iOS, open Profile → Privacy &amp; account → Delete my account. On Android, open Profile → Delete anonymous account. This removes the anonymous account, prayers, activity, settings and stored push values.</p>
+    <section data-help-language="en">
+      <p class="help-intro">Find quick answers about prayers, privacy, notifications, subscriptions and your account.</p>
 
-    <h2>Report a prayer</h2>
-    <p>Open the prayer, use the report action and confirm. Reported content enters moderation and is hidden after the reporting thresholds are reached.</p>
+      <div class="faq-group">
+        <h2>Prayers</h2>
+        <details><summary>How do I share a prayer?</summary><p>Tap the plus button on the prayer map or feed, write your prayer, choose a category and decide whether to share an approximate location. Accept the community guidelines, then tap Share prayer.</p></details>
+        <details><summary>Why was my prayer text rejected?</summary><p>HallelujahMeet does not allow hateful, sexual, threatening or abusive language. Rewrite the prayer respectfully and try again. You may still ask for help when describing violence, abuse, self-harm or another difficult situation affecting you. Religious expressions are not rejected simply because they are associated with a particular religion.</p></details>
+        <details><summary>Can people see who wrote my prayer?</summary><p>Prayers are anonymous by default. A display name is optional. HallelujahMeet does not ask for your name, email address or phone number to create an anonymous account.</p></details>
+        <details><summary>How does location sharing work?</summary><p>Location sharing is off by default. If you turn it on for a prayer, only an approximate area is shared, never your precise position. You can post every prayer without a location.</p></details>
+      </div>
 
-    <h2>Privacy choices</h2>
-    <p>Open Profile → Privacy &amp; account on iOS, or the privacy and notification rows in Profile on Android, to revisit advertising consent, notification settings, location controls and the privacy policy.</p>
+      <div class="faq-group">
+        <h2>Community and safety</h2>
+        <details><summary>What happens when I tap I prayed?</summary><p>The prayer receives one prayer acknowledgement from your anonymous account. You can only add one acknowledgement to each prayer, and you cannot add one to your own prayer.</p></details>
+        <details><summary>How do I report inappropriate content?</summary><p>Open the prayer, tap the report flag and confirm. The prayer is hidden from you immediately and sent to moderation. Do not use a report simply because you disagree with a sincere prayer.</p></details>
+        <details><summary>Is HallelujahMeet an emergency service?</summary><p>No. HallelujahMeet cannot provide emergency assistance or monitor prayers continuously. If someone is in immediate danger, contact the local emergency services where you are.</p></details>
+      </div>
 
-    <h2>Contact</h2>
-    <p>For help or a privacy request, email <a href="mailto:post@hallelujahmeet.com">post@hallelujahmeet.com</a>. Please do not include sensitive prayer details unless necessary.</p>
+      <div class="faq-group">
+        <h2>Free access, Premium and Feel the Bible</h2>
+        <details><summary>Is HallelujahMeet free?</summary><p>Downloading the app is free. Prayer, churches, ordinary Bible reading, text search, the daily verse and devotional remain free with advertising. Premium is optional. Choose Continue with free version on the subscription page if you do not want to subscribe.</p></details>
+        <details><summary>How do I skip the introduction?</summary><p>On current iPhone and Android versions, tap Skip during the introduction to go straight to the subscription page. Existing subscribers keep their access. Skipping the introduction does not start a subscription.</p></details>
+        <details><summary>What is Premium – Give Bibles?</summary><p>Give a Bible. Spread the Gospel. Premium supports Bible work and provides an ad-free experience, voice search and deeper Bible explanations in Feel the Bible. In Norway the monthly price is NOK 19; in the United States it is USD 1.99. Other countries use local prices. Your store shows the actual price before you confirm.</p></details>
+        <details><summary>Can Feel the Bible read the Bible aloud?</summary><p>Feel the Bible lets you read Scripture and find verses by reference, topic or situation. With Premium you can speak your question into the microphone; it is converted to a search request. Voice search is not Bible audio playback. Deeper explanations are separate from Scripture quotations. Available Bible editions vary by language.</p></details>
+        <details><summary>How does the 14-day free trial work?</summary><p>Eligible new subscribers on Apple App Store and Google Play can receive 14 days free. The app checks the store offer and your eligibility; if you are not eligible, the ordinary price is shown. Unless canceled before renewal, the trial becomes a paid monthly subscription automatically. Check the store purchase sheet for your price and dates. On Apple, cancel at least 24 hours before the trial ends if you do not want to renew.</p></details>
+        <details><summary>How do I manage or cancel my subscription?</summary><p>Open Profile and the card for Bible support or your active subscription, then choose Manage or cancel subscription. iPhone: Settings → your name → Subscriptions → HallelujahMeet. Android: Google Play → profile picture → Payments &amp; subscriptions → Subscriptions → HallelujahMeet. Use the store account that made the purchase. You can also use the Apple and Google links below.</p></details>
+        <details><summary>What happens after cancellation or account deletion?</summary><p>Paid access normally continues until the paid period ends. A free trial may end earlier according to the store terms. When access ends, you can continue with the free version and advertising. Uninstalling the app or deleting your HallelujahMeet account does not cancel billing: cancel with Apple or Google.</p></details>
+        <details><summary>How do I restore Premium?</summary><p>Use the same Apple or Google account as for the purchase. Open Profile, open the Bible-support or subscription card, and choose Restore purchases. Do not buy a second subscription to restore access. If access is missing, contact support with your platform and receipt/order reference, without payment-card details or private prayer text.</p></details>
+        <details><summary>How does my subscription support Bible work?</summary><p>50% of net subscription income is set aside for Bible distribution and Bible work. Net income means the amount left after store fees, VAT and external service costs such as AI. The other half goes to the business and covers operating costs, development and marketing. Premium purchases digital app features; it is not a charitable donation. We do not promise a specific number of Bibles per payment.</p></details>
+        <p><a href="https://apps.apple.com/account/subscriptions">Manage Apple subscriptions</a> · <a href="https://play.google.com/store/account/subscriptions">Manage Google Play subscriptions</a> · <a href="terms">Subscription terms</a></p>
+      </div>
+
+      <div class="faq-group">
+        <h2>Settings and account</h2>
+        <details><summary>How do I change language or translation?</summary><p>Open Profile and choose Language. Automatically translated prayers can be switched back to their original text from the prayer card.</p></details>
+        <details><summary>Why am I not receiving notifications?</summary><p>Check the notification switches under Profile. If notifications were denied, open your phone's system settings and allow notifications for HallelujahMeet. Some remote notifications may also require an internet connection.</p></details>
+        <details><summary>How do I delete my account and data?</summary><p>Open Profile and choose Delete account. Confirming permanently removes the anonymous account and its stored data. This cannot be undone.</p></details>
+        <details><summary>What should I try if the app is not working?</summary><p>Check your internet connection, close and reopen the app, and install the newest available version. If the problem continues, email support and include your phone model, operating system version and what happened—but do not include sensitive prayer text.</p></details>
+      </div>
+
+      <aside class="contact-card">
+        <p class="eyebrow">Still need help?</p>
+        <h2>Email our support team</h2>
+        <p>We will help you. Please do not include sensitive prayer details unless necessary.</p>
+        <a class="contact-button" href="mailto:post@hallelujahmeet.com">post@hallelujahmeet.com</a>
+      </aside>
+    </section>
+
+    <section data-help-language="nb" hidden>
+      <p class="help-intro">Finn raske svar om bønner, personvern, varsler, abonnement og kontoen din.</p>
+
+      <div class="faq-group">
+        <h2>Bønner</h2>
+        <details><summary>Hvordan deler jeg en bønn?</summary><p>Trykk på plussknappen på bønnekartet eller i feeden, skriv bønnen, velg kategori og bestem om du vil dele et omtrentlig sted. Godta fellesskapsreglene og trykk deretter på Del bønn.</p></details>
+        <details><summary>Hvorfor ble bønneteksten min avvist?</summary><p>HallelujahMeet tillater ikke hatefulle, seksualiserte, truende eller krenkende formuleringer. Skriv bønnen respektfullt og prøv igjen. Du kan fortsatt be om hjelp når du beskriver vold, overgrep, selvskading eller en annen vanskelig situasjon du står i. Religiøse uttrykk avvises ikke bare fordi de forbindes med en bestemt religion.</p></details>
+        <details><summary>Kan andre se hvem som skrev bønnen min?</summary><p>Bønner er anonyme som standard. Visningsnavn er valgfritt. HallelujahMeet ber ikke om navn, e-postadresse eller telefonnummer for å opprette en anonym konto.</p></details>
+        <details><summary>Hvordan fungerer posisjonsdeling?</summary><p>Posisjonsdeling er avslått som standard. Hvis du slår den på for en bønn, deles bare et omtrentlig område – aldri den nøyaktige posisjonen din. Alle bønner kan publiseres uten sted.</p></details>
+      </div>
+
+      <div class="faq-group">
+        <h2>Fellesskap og trygghet</h2>
+        <details><summary>Hva skjer når jeg trykker Jeg har bedt?</summary><p>Bønnen får én bekreftelse fra den anonyme kontoen din. Du kan bare registrere én bekreftelse per bønn, og du kan ikke gjøre det på din egen bønn.</p></details>
+        <details><summary>Hvordan rapporterer jeg upassende innhold?</summary><p>Åpne bønnen, trykk på rapporteringsflagget og bekreft. Bønnen skjules umiddelbart for deg og sendes til moderering. Ikke rapporter en oppriktig bønn bare fordi du er uenig i den.</p></details>
+        <details><summary>Er HallelujahMeet en nødtjeneste?</summary><p>Nei. HallelujahMeet kan ikke gi akutt hjelp eller overvåke bønner kontinuerlig. Hvis noen er i umiddelbar fare, må du kontakte lokale nødetater der du befinner deg.</p></details>
+      </div>
+
+      <div class="faq-group">
+        <h2>Gratisversjon, Premium og Feel the Bible</h2>
+        <details><summary>Er HallelujahMeet gratis?</summary><p>Appen er gratis å laste ned. Bønn, kirker, vanlig bibellesing, tekstsøk, dagens bibelvers og andakt er fortsatt gratis med reklame. Premium er frivillig. Velg Fortsett med gratisversjonen på abonnementssiden dersom du ikke vil abonnere.</p></details>
+        <details><summary>Hvordan hopper jeg over introduksjonen?</summary><p>I oppdaterte iPhone- og Android-versjoner trykker du Hopp over i introduksjonen for å gå rett til abonnementssiden. Eksisterende abonnenter beholder tilgangen. Å hoppe over introduksjonen starter ikke et abonnement.</p></details>
+        <details><summary>Hva er Premium – Gi bibler?</summary><p>Gi en bibel. Spre evangeliet. Premium støtter bibelarbeid og gir reklamefri bruk, talesøk og dypere bibelforklaringer i Feel the Bible. Månedsprisen er 19 kroner i Norge og USD 1,99 i USA. Andre land bruker lokale priser. Appbutikken viser faktisk pris før du bekrefter.</p></details>
+        <details><summary>Kan Feel the Bible lese Bibelen høyt?</summary><p>Feel the Bible lar deg lese Bibelen og finne vers etter referanse, tema eller situasjon. Med Premium kan du lese inn spørsmålet ditt med mikrofonen; det gjøres om til et søk. Talesøk er ikke avspilling av Bibelen som lyd. Dypere forklaringer holdes atskilt fra selve bibelteksten. Tilgjengelige bibelutgaver varierer mellom språk.</p></details>
+        <details><summary>Hvordan fungerer 14 dagers gratis prøveperiode?</summary><p>Kvalifiserte nye abonnenter på Apple App Store og Google Play kan få 14 dager gratis. Appen kontrollerer tilbudet og din kvalifikasjon hos appbutikken; hvis du ikke kvalifiserer, vises ordinær pris. Prøveperioden går automatisk over til et betalt månedsabonnement hvis du ikke sier opp før fornyelsen. Kontroller pris og datoer i butikkens kjøpsvindu. Hos Apple må du si opp minst 24 timer før prøveperioden utløper hvis du ikke vil fortsette.</p></details>
+        <details><summary>Hvordan administrerer eller sier jeg opp abonnementet?</summary><p>Åpne Profil og kortet for bibelstøtte eller ditt aktive abonnement, og velg Administrer eller si opp abonnement. iPhone: Innstillinger → navnet ditt → Abonnementer → HallelujahMeet. Android: Google Play → profilbildet → Betalinger og abonnementer → Abonnementer → HallelujahMeet. Bruk butikkontoen som kjøpte abonnementet. Du kan også bruke Apple- og Google-lenkene nedenfor.</p></details>
+        <details><summary>Hva skjer etter oppsigelse eller sletting av konto?</summary><p>Betalt tilgang fortsetter normalt ut perioden du har betalt for. En gratis prøveperiode kan avsluttes tidligere etter butikkens vilkår. Når tilgangen utløper, kan du fortsette med gratisversjonen med reklame. Sletting av appen eller HallelujahMeet-kontoen avslutter ikke betalingen: si opp hos Apple eller Google.</p></details>
+        <details><summary>Hvordan gjenoppretter jeg Premium?</summary><p>Bruk samme Apple- eller Google-konto som ved kjøpet. Åpne Profil, åpne kortet for bibelstøtte eller abonnement, og velg Gjenopprett kjøp. Ikke kjøp et nytt abonnement for å gjenopprette tilgangen. Kontakt support med plattform og kvitterings-/ordrereferanse hvis tilgangen mangler, uten kortopplysninger eller privat bønnetekst.</p></details>
+        <details><summary>Hvordan støtter abonnementet bibelarbeidet?</summary><p>50 % av netto abonnementsinntekter settes av til bibelutdeling og bibelarbeid. Netto er beløpet som står igjen etter butikkgebyrer, merverdiavgift og eksterne tjenestekostnader som AI. Den andre halvparten går til virksomheten og dekker drift, utvikling og markedsføring. Premium er kjøp av digitale appfunksjoner, ikke en donasjon. Vi lover ikke et bestemt antall bibler per betaling.</p></details>
+        <p><a href="https://apps.apple.com/account/subscriptions">Administrer Apple-abonnement</a> · <a href="https://play.google.com/store/account/subscriptions">Administrer Google Play-abonnement</a> · <a href="terms">Abonnementsvilkår</a></p>
+      </div>
+
+      <div class="faq-group">
+        <h2>Innstillinger og konto</h2>
+        <details><summary>Hvordan endrer jeg språk eller oversettelse?</summary><p>Åpne Profil og velg Språk. Automatisk oversatte bønner kan vises på originalspråket igjen fra bønnekortet.</p></details>
+        <details><summary>Hvorfor mottar jeg ikke varsler?</summary><p>Kontroller varselbryterne under Profil. Hvis varsler er avslått, åpner du systeminnstillingene på telefonen og tillater varsler for HallelujahMeet. Enkelte fjernvarsler krever også internettilkobling.</p></details>
+        <details><summary>Hvordan sletter jeg kontoen og dataene mine?</summary><p>Åpne Profil og velg Slett konto. Når du bekrefter, slettes den anonyme kontoen og lagrede data permanent. Dette kan ikke angres.</p></details>
+        <details><summary>Hva gjør jeg hvis appen ikke virker?</summary><p>Kontroller internettilkoblingen, lukk og åpne appen, og installer den nyeste tilgjengelige versjonen. Hvis problemet fortsetter, sender du support en e-post med telefonmodell, operativsystemversjon og hva som skjedde – men ikke sensitiv bønnetekst.</p></details>
+      </div>
+
+      <aside class="contact-card">
+        <p class="eyebrow">Trenger du fortsatt hjelp?</p>
+        <h2>Send e-post til support</h2>
+        <p>Vi hjelper deg. Ikke ta med sensitive detaljer fra en bønn med mindre det er nødvendig.</p>
+        <a class="contact-button" href="mailto:post@hallelujahmeet.com">post@hallelujahmeet.com</a>
+      </aside>
+    </section>
   </main>
 </body>
 </html>
